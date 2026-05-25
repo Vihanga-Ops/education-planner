@@ -8,8 +8,8 @@ A dynamic and visually polished **Education Planner** web application built with
 
 | | Link |
 |---|---|
-| 🌐 **Hosted Link** | [Click here](https://your-project.netlify.app) ← _Replace with your Netlify URL_ |
-| 🐙 **GitHub Repository** | [Click here](https://github.com/YOUR_USERNAME/education-planner) ← _Replace with your GitHub URL_ |
+| 🌐 **Hosted Link** | [Click here](https://profound-cajeta-613e9b.netlify.app/) ← _Replace with your Netlify URL_ |
+| 🐙 **GitHub Repository** | [Click here](https://github.com/Vihanga-Ops/education-planner.git) ← _Replace with your GitHub URL_ |
 
 ---
 
