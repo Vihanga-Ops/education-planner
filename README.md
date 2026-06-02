@@ -8,8 +8,8 @@ A dynamic and visually polished **Education Planner** web application built with
 
 | | Link |
 |---|---|
-| 🌐 **Hosted Link** | [Click here](https://profound-cajeta-613e9b.netlify.app/) ← _Replace with your Netlify URL_ |
-| 🐙 **GitHub Repository** | [Click here](https://github.com/Vihanga-Ops/education-planner.git) ← _Replace with your GitHub URL_ |
+| 🌐 **Hosted Link** | [Click here](https://profound-cajeta-613e9b.netlify.app/) |
+| 🐙 **GitHub Repository** | [Click here](https://github.com/Vihanga-Ops/education-planner.git) |
 
 ---
 
@@ -203,7 +203,7 @@ Card accent colors cycle through: `#6c63ff`, `#ff6584`, `#43e97b`, `#f7971e`, `#
 
 ## 👨‍💻 Author
 
-> Add your name, student ID, and submission date here.
+Vihanga Pathirana
 
 ---
 
